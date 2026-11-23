@@ -1,8 +1,8 @@
 class TogliiCli < Formula
   desc "Command-line tunnel client for Toglii"
-  homepage "https://toglii.com"
+  homepage "https://toglii.com/"
 
-  # A template: release CI fills in 0.1.37 and f5841d940a1ee2b93216986c30be235556148923188bfada3162b5e06b7b7c2e on every v* tag and
+  # A template: release CI fills in the version and sha256 on every v* tag and
   # pushes the result to the tap (StarEngineStudio/homebrew-toglii). See
   # README.md.
   #
