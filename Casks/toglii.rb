@@ -1,8 +1,13 @@
 cask "toglii" do
-  version :latest
-  sha256 :no_check
+  # A template: release CI fills in 0.1.37 and 9733c097656d606fdbbe74d50daba3206975c19a091b1b9637d987a980a73fb0 on every v* tag and
+  # pushes the result to the tap (StarEngineStudio/homebrew-toglii). See
+  # README.md. A real version is what makes `brew upgrade` update the app;
+  # `version :latest` casks are skipped unless run with --greedy, and the app
+  # has no updater of its own.
+  version "0.1.37"
+  sha256 "9733c097656d606fdbbe74d50daba3206975c19a091b1b9637d987a980a73fb0"
 
-  url "https://dl.toglii.com/Toglii-macOS-aarch64.dmg"
+  url "https://dl.toglii.com/v#{version}/Toglii-macOS-aarch64.dmg"
   name "Toglii"
   desc "Desktop client for the Toglii game tunnel"
   homepage "https://toglii.com"
@@ -11,7 +16,8 @@ cask "toglii" do
   # supported yet; drop this line once a universal/x86_64 build is published.
   depends_on arch: :arm64
 
-  app "Toglii.app"
+  # The bundle is named after the Tauri `productName` ("ggwp"), not the brand.
+  app "ggwp.app"
 
   # The app is not yet signed/notarized with an Apple Developer ID, so macOS
   # quarantines the download and Gatekeeper reports it as "damaged". Strip the
@@ -19,7 +25,7 @@ cask "toglii" do
   # delete this block — Gatekeeper will accept it on its own.
   postflight do
     system_command "/usr/bin/xattr",
-                   args: ["-cr", "#{appdir}/Toglii.app"]
+                   args: ["-cr", "#{appdir}/ggwp.app"]
   end
 
   zap trash: [
