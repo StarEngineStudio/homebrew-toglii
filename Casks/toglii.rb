@@ -2,10 +2,11 @@ cask "toglii" do
   # A template: release CI fills in the version and sha256 on every v* tag and
   # pushes the result to the tap (StarEngineStudio/homebrew-toglii). See
   # README.md. A real version is what makes `brew upgrade` update the app;
-  # `version :latest` casks are skipped unless run with --greedy, and the app
-  # has no updater of its own.
-  version "0.1.37"
-  sha256 "9733c097656d606fdbbe74d50daba3206975c19a091b1b9637d987a980a73fb0"
+  # `version :latest` casks are skipped unless run with --greedy. The app's
+  # own updater stands aside when it finds this cask's Caskroom folder, so
+  # brew stays the only thing that updates a cask install.
+  version "0.1.38"
+  sha256 "32c2c737a5e8217732d353f46973c93c051188baefae07eb7834a4a6bb129839"
 
   url "https://dl.toglii.com/v#{version}/Toglii-macOS-aarch64.dmg"
   name "Toglii"
