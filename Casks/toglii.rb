@@ -5,8 +5,8 @@ cask "toglii" do
   # `version :latest` casks are skipped unless run with --greedy. The app's
   # own updater stands aside when it finds this cask's Caskroom folder, so
   # brew stays the only thing that updates a cask install.
-  version "0.1.38"
-  sha256 "32c2c737a5e8217732d353f46973c93c051188baefae07eb7834a4a6bb129839"
+  version "0.1.39"
+  sha256 "4142195fa77dadbba0f6c74fac85d99ad1a391e83c85f7bd0bec1826496297a0"
 
   url "https://dl.toglii.com/v#{version}/Toglii-macOS-aarch64.dmg"
   name "Toglii"
