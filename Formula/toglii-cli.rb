@@ -11,9 +11,9 @@ class TogliiCli < Formula
   # release. The version-less dl.toglii.com URL can't do either: a formula has
   # no `version :latest`, so Homebrew read "64" out of "aarch64" and never saw
   # an update.
-  url "https://dl.toglii.com/v0.1.39/Toglii-CLI-macOS-aarch64.tar.gz"
-  version "0.1.39"
-  sha256 "03bf4df9e7b0454ff118b2f3eca93f80fe8c4a8e4870f4b50b1379efecaef04a"
+  url "https://dl.toglii.com/v0.1.40/Toglii-CLI-macOS-aarch64.tar.gz"
+  version "0.1.40"
+  sha256 "1e932d863225b9e1975a201c03537c0b658a28b9ac2f8016bfed9bb3bcf3be6b"
   # Installs from the version-less era are recorded as version "64", which
   # sorts above every real version. A higher version_scheme marks them
   # outdated anyway, so a plain `brew upgrade` moves them over. Never lower it.
